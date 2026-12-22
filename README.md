@@ -10,7 +10,7 @@ The Eleventy Image plugin works through Eleventy's HTML transform. That transfor
 
 ## Use it
 
-1. You need Eleventy 3.1 or higher. Install `@11ty/eleventy-img` if you haven't already.
+1. You need Eleventy 3.1.0 or higher. Install `@11ty/eleventy-img` if you haven't already.
 2. This snippet sets up the Eleventy Image plugin along with its own step in Eleventy's HTML transform. If your project already has an `eleventy.config.js`, or already uses the image plugin or its own HTML transforms, don't paste this over them. Add the parts of this one to yours, and adjust your own transforms to fit. Keep a copy of your current config first, so you can go back if you don't like the result.
 3. In `PROCESS_ONLY`, change `images/optimize/` to the folder you want processed.
 4. Use your own images. Set their sizes the way you normally would with the image plugin, for example a `width` attribute on the `<img>`, or the plugin's `widths` option.
@@ -19,7 +19,7 @@ The comments in `eleventy.config.js` explain how the folder matching works and w
 
 ## Where it works
 
-It works on Eleventy 3.1 and higher, including sites that use a path prefix, with or without the `url` filter on image paths. We tried it with the versions from the time Eleventy 3.1 came out (Eleventy 3.1.0 with `@11ty/eleventy-img` 6.0.4) and with current ones (Eleventy 3.1.8 with `@11ty/eleventy-img` 7.1.1). We haven't tried every version in between. If you're still on Eleventy 3.0 or earlier, this probably isn't a solution you can use.
+It works on Eleventy 3.1.0 and higher, including sites that use a path prefix, with or without the `url` filter on image paths. We tried it with the versions from the time Eleventy 3.1.0 came out (Eleventy 3.1.0 with `@11ty/eleventy-img` 6.0.4) and with current ones (Eleventy 3.1.8 with `@11ty/eleventy-img` 7.1.1). We haven't tried every version in between. If you're still on Eleventy 3.0 or earlier, this probably isn't a solution you can use.
 
 ### Gotcha: a real folder named like your sub-folder
 
@@ -40,7 +40,7 @@ The code takes `/blog` off the image path, because it can't tell it from the pre
 
 ## Updates
 
-- **22 Dec 2026:** The first version failed on sites with a path prefix, with an error when the image path went through the `url` filter. After several attempts, this version fixes that, using the same Eleventy HTML transform with one extra step. It needs Eleventy 3.1 or higher.
+- **22 Dec 2026:** The first version failed on sites with a path prefix, with an error when the image path went through the `url` filter. After several attempts, this version fixes that, using the same Eleventy HTML transform with one extra step. It needs Eleventy 3.1.0 or higher.
 - **22 Dec 2026:** First post.
 
 ## About this
